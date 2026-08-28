@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="assets/star-note.png" width="148" alt="星藏家图标">
 </p>
@@ -352,7 +354,7 @@ Windows 10/11 x64 用户可从 [GitHub Releases](https://github.com/Fenglin-Mapl
 
 应用创建的 Node、Python、FFmpeg、yt-dlp、CTranslate2、CUDA、VC++ 和 Git 子进程会使用项目目录中的绝对路径与受控环境。应用会清除用户的 `PATH`、`PYTHONPATH`、Conda/虚拟环境、`NODE_PATH`、`NODE_OPTIONS`、自定义 faster-whisper 覆盖变量、全局 Git 配置、SSH 配置和凭据辅助程序，只保留项目运行时目录及必要的 Windows 系统目录；因此不会因为电脑安装了其它版本的 Node、Python、FFmpeg 或 Git 而改变主工作流。RAG 的 `run_command` 仍是用户明确授权的 CMD 能力，但同样使用受控 PATH；需要访问系统命令时应明确使用绝对路径。
 
-源码运行：
+源码运行（需要 Node.js 22 或更高版本）：
 
 ```powershell
 git clone https://github.com/Fenglin-Maple/star-owner.git
